@@ -1,1 +1,7 @@
-
+1) connected vs code folder to github repo by-
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin <your-repo-url>
+git push -u origin main
